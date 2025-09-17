@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Site Under Maintenance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="background"></div>
+<main class="container" role="main" aria-labelledby="title">
+  <section class="card" aria-live="polite">
+    <div class="icon" aria-hidden="true">
+      <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M21.4 11.6l-2.02-2.02a1 1 0 00-1.28-.12l-1.68 1.22a6.5 6.5 0 01-3.6-3.6l1.22-1.68a1 1 0 00-.12-1.28L11.6 2.6a1 1 0 00-1.6.22 9.5 9.5 0 00-.92 2.9 9.7 9.7 0 00.41 4.53 9.7 9.7 0 004.26 5.41 9.7 9.7 0 004.53.41 9.5 9.5 0 002.9-.92 1 1 0 00.22-1.6z" fill="currentColor"/>
+        <path d="M7 19l4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <h1 id="title">We're performing maintenance</h1>
+    <p class="subtitle">We're improving your experience. Thank you for your patience.</p>
+
+    <div class="countdown" aria-label="Time remaining">
+      <div class="time-segment"><span id="days">0</span><label>Days</label></div>
+      <div class="time-segment"><span id="hours">00</span><label>Hours</label></div>
+      <div class="time-segment"><span id="minutes">00</span><label>Minutes</label></div>
+      <div class="time-segment"><span id="seconds">00</span><label>Seconds</label></div>
+    </div>
+
+    <div class="contact">
+      <h2>Contact us</h2>
+      <ul>
+        <li>
+          <a href="mailto:fuelsave.co@gmail.com" class="link">fuelsave.co@gmail.com</a>
+        </li>
+        <li id="phone-wrapper">
+          <a id="phone-link" class="link" href="#" aria-label="Phone number">Add your number</a>
+        </li>
+      </ul>
+    </div>
+
+    <p class="footnote">We'll be back online as soon as possible.</p>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+
